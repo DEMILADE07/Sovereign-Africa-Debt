@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Generated HTML files
+*.html
+!presentation.html
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Documentation/Explanation files
+*_EXPLANATION.md
+*_GUIDE.md
+*_SUMMARY.md
+*_ANALYSIS.md
+*_RESPONSE.md
+*_REVIEW.md
+*_UNDERSTANDING.md
+*_STRATEGY.md
+*_UPDATE.md
+ANALYSIS_*.md
+CORRELATION_*.md
+CURRENCY_*.md
+DATA_*.md
+DEPLOYMENT_*.md
+FORECAST_*.md
+HACKATHON_*.md
+ML_*.md
+MODEL_*.md
+POLICY_*.md
+PROBLEM_*.md
+QUICK_*.md
+SDG_*.md
+TROUBLESHOOTING.md
+UPDATES_*.md
+VOLATILITY_*.md
+CLEAR_*.md
+
+# Check/Test scripts
+check_*.py
+test_*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
